@@ -68,7 +68,7 @@ const GradientCard = React.forwardRef<HTMLDivElement, GradientCardProps>(
             alt={`${title} background graphic`}
             variants={imageAnimation}
             transition={{ type: "spring", stiffness: 400, damping: 15 }}
-            className="absolute -right-1/4 -bottom-1/4 w-3/4 opacity-80 pointer-events-none dark:opacity-30"
+            className="absolute -right-16 -bottom-8 w-2/3 md:-right-1/4 md:-bottom-1/4 md:w-3/4 opacity-80 pointer-events-none dark:opacity-30"
           />
 
           {/* Card Content */}
@@ -83,7 +83,7 @@ const GradientCard = React.forwardRef<HTMLDivElement, GradientCardProps>(
             </div>
 
             {/* Title and Description */}
-            <div className="flex-grow">
+            <div className="grow">
               <h3 className="text-2xl font-bold text-foreground mb-2">{title}</h3>
               <p className="text-foreground/70 max-w-xs">{description}</p>
             </div>
