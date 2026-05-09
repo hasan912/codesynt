@@ -5,8 +5,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        agencyOrange: "#f59e0b",
-        agencyDark: "#0f1f18",
+        agencyBg: "var(--bg-agency)",
+        agencyText: "var(--text-main)",
+        agencyPrimary: "var(--primary-accent)",
+        agencySecondary: "var(--secondary-accent)",
+        agencyOrange: "var(--primary-accent)",
+        agencyDark: "var(--text-main)",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],

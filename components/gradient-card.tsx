@@ -12,10 +12,10 @@ const cardVariants = cva(
   {
     variants: {
       gradient: {
-        orange: "bg-gradient-to-br from-orange-100 to-amber-200/50",
-        gray: "bg-gradient-to-br from-slate-100 to-slate-200/50",
-        purple: "bg-gradient-to-br from-purple-100 to-indigo-200/50",
-        green: "bg-gradient-to-br from-emerald-100 to-teal-200/50",
+        orange: "bg-gradient-to-br from-agencySecondary/30 to-agencyPrimary/35",
+        gray: "bg-gradient-to-br from-background to-secondary/40",
+        purple: "bg-gradient-to-br from-secondary/20 to-primary/20",
+        green: "bg-gradient-to-br from-primary/20 to-agencySecondary/35",
       },
     },
     defaultVariants: {
@@ -74,7 +74,7 @@ const GradientCard = React.forwardRef<HTMLDivElement, GradientCardProps>(
           {/* Card Content */}
           <div className="z-10 flex flex-col h-full">
             {/* Badge */}
-            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-background/50 px-3 py-1 text-sm font-medium text-foreground/80 backdrop-blur-sm w-fit">
+            <div className="mb-4 inline-flex w-fit items-center gap-2 rounded-full bg-background/60 px-3 py-1 text-sm font-medium text-agencyText/80 backdrop-blur-sm">
               <span 
                 className="h-2 w-2 rounded-full" 
                 style={{ backgroundColor: badgeColor }}
@@ -84,14 +84,14 @@ const GradientCard = React.forwardRef<HTMLDivElement, GradientCardProps>(
 
             {/* Title and Description */}
             <div className="grow">
-              <h3 className="text-2xl font-bold text-foreground mb-2">{title}</h3>
-              <p className="text-foreground/70 max-w-xs">{description}</p>
+              <h3 className="mb-2 text-2xl font-bold text-agencyText">{title}</h3>
+              <p className="max-w-xs text-agencyText/70">{description}</p>
             </div>
             
             {/* Call to Action Link */}
             <Link
               href={ctaHref}
-              className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground"
+              className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-agencyText"
               suppressHydrationWarning
             >
               {ctaText}

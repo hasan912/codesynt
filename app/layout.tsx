@@ -2,6 +2,8 @@ import type { Metadata } from "next"
 import { Inter } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
+import Nav from "@/components/Nav"
+import Footer from "@/components/Footer"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -41,8 +43,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} bg-background`} suppressHydrationWarning>
       <body className="bg-background font-sans text-foreground antialiased" suppressHydrationWarning>
+        <Nav/>
         {children}
         {process.env.NODE_ENV === "production" && <Analytics />}
+        <Footer/>
       </body>
     </html>
   )
